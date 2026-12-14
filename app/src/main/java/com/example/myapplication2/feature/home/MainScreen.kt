@@ -2,7 +2,9 @@ package com.example.myapplication2.feature.home
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.runtime.Composable
@@ -13,6 +15,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.myapplication2.R
 import com.example.myapplication2.ui.components.HeaderSection
+import com.example.myapplication2.ui.components.SearchRow
 
 @Composable
 @Preview
@@ -25,6 +28,8 @@ fun MainScreen(){
             .background(color = colorResource(R.color.light_grey)),
         contentPadding = PaddingValues(bottom = 100.dp)
     ) {
-        item{ HeaderSection() }
+        item { HeaderSection() }
+        item { Spacer(Modifier.height(16.dp)) }
+        item { SearchRow() }
     }
 }
